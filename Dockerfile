@@ -1,4 +1,4 @@
-FROM trion/ng-cli-karma:22.2.5
+FROM trion/ng-cli-karma:22.3.1
 
 LABEL ng-cli-karma='22.3.0'
 
